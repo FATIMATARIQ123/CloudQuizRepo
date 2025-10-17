@@ -1,0 +1,12 @@
+Cloud Service Models describe what kind of service the cloud provide to users. There are three main types:
+
+1. IaaS (Infrastructure as a Service) It offers basic computing resourses like servers, storage, and networking.
+   For Example: Amazon EC2, Google Compute Engine.
+
+2. PaaS (Platform as a Service) It offers a platform for developing, testing, and deploying applications.
+   For Example: Microsoft Azure App Service, Heroku.
+
+3. SaaS (Software as a Service) It offers ready to use software applications over the internet.
+   For Example: Gmail, Zoom.
+
+
